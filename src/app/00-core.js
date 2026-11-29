@@ -607,7 +607,7 @@ V.kn_graph = () => {
   routesN.forEach((r,i)=>pos["r:"+r]=[col[1], 40+i*(H-70)/(routesN.length-1)]);
   scopeN.forEach((s,i)=>pos["s:"+s]=[col[2], 70+i*(H-130)/(scopeN.length-1)]);
   const edges=new Set(); D.events.forEach(e=>edges.add("r:"+e.route+"|t:"+e.type));
-  const sc={CSA:["Individuals","Teams"],BDA:["Individuals","Teams","Networks","Community organisations"],EA:["Individuals","Networks","Community organisations"],NDA:["Individuals","Community organisations"],HONOURS:["Individuals"],INTERNAL:["Individuals","Teams","Networks"],AIG:["Individuals","Teams"],CSAI:["Individuals","Teams"],DATAC:["Individuals","Teams"],IESE:["Teams"],LGC:["Teams"],MJ:["Teams"],SPSA:["Individuals","Teams"],HSJ:["Teams"]};
+  const sc={CSA:["Individuals","Teams"],BDA:["Individuals","Teams","Networks","Community organisations"],EA:["Individuals","Networks","Community organisations"],NDA:["Individuals","Community organisations"],HONOURS:["Individuals"],OPENUK:["Individuals","Teams","Community organisations"],INTERNAL:["Individuals","Teams","Networks"],AIG:["Individuals","Teams"],CSAI:["Individuals","Teams"],DATAC:["Individuals","Teams"],IESE:["Teams"],LGC:["Teams"],MJ:["Teams"],SPSA:["Individuals","Teams"],HSJ:["Teams"]};
   Object.entries(sc).forEach(([r,ss])=>ss.forEach(s=>edges.add("r:"+r+"|s:"+s)));
   let g=`<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Knowledge graph linking recognition routes to event types and to who they recognise"><g id="kgE">`;
   edges.forEach(k=>{ const [a,b]=k.split("|"); const [x1,y1]=pos[a],[x2,y2]=pos[b]; g+=`<path data-e="${a} ${b}" d="M${x1} ${y1} C ${(x1+x2)/2} ${y1}, ${(x1+x2)/2} ${y2}, ${x2} ${y2}" fill="none" stroke="var(--rule)" stroke-width="1.6"/>`; });

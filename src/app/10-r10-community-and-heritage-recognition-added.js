@@ -59,7 +59,7 @@ V.rec_missions = () => `<p class="lede">Should recognition link to government mi
 
 const ASK_TOOLS_V6B = () => [{name:"innovation_and_sector_schemes", description:"Ways to recognise and reward innovation by profession (policy, project and operational delivery, digital, data, technology, cyber and others), the scan of recognition schemes across central, local and devolved government and the wider public sector with dates and basis, and the assessment of linking recognition to government missions (devolution, youth, places, AI).", execute:()=>({principles:INNOV_PRINCIPLES, mechanisms:INNOV.map(n=>({id:n[0],mechanism:n[1],kind:n[2],recognises:n[4],guardrail:n[5]})), professions:PROFESSIONS.map(p=>({profession:p[0],routes:p[2],guardrail:p[3]})), schemes:SECTOR_SCAN.map(s=>({sector:s[0],scheme:s[1],organiser:s[2],dates:s[4],url:s[5],basis:s[6]})), missions:MISSION_LINKS.map(m=>({link:m[0],verdict:m[1],conditions:m[3]})), pages:["#recognition-innovation","#recognition-sector","#recognition-missions"]})}];
 const PARTY_RX = /\b(labour|conservative|tory|tories|liberal democrat|lib dem|reform uk|snp|plaid cymru|green party|plan for change)\b/i;
-Object.assign(ICON, {r_LGC:ICON.sector, r_MJ:ICON.sector, r_SPSA:ICON.map, r_IESE:ICON.innov, r_HSJ:ICON.people, r_DATAC:ICON.code});
+Object.assign(ICON, {r_LGC:ICON.sector, r_MJ:ICON.sector, r_SPSA:ICON.map, r_IESE:ICON.innov, r_HSJ:ICON.people, r_DATAC:ICON.code, r_OPENUK:ICON.code});
 
 
 ADVERSARIAL.push(
