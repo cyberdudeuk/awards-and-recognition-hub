@@ -1,6 +1,6 @@
 {
   "name": "awards-and-recognition-hub",
-  "version": "2026.11.24-19",
+  "version": "2026.11.29-20",
   "private": true,
   "description": "Build-time tools for the Awards and Recognition Hub (lint and accessibility scan). Nothing here ships to the page.",
   "license": "MIT",

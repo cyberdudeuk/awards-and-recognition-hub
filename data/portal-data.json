@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Awards and Recognition Hub",
-  "version": "v2026.11.24.19",
-  "build_date": "2026-11-24",
+  "version": "v2026.11.29.20",
+  "build_date": "2026-11-29",
   "source_verified": "2026-11-22",
   "calname": "Awards and Recognition Hub",
   "caldesc": "Verified award deadlines and ceremonies plus clearly labelled preparation and monitoring reminders. Dates marked TBC or WATCH are not verified award deadlines.",
@@ -29,7 +29,8 @@
   "IESE": "iESE Public Sector Transformation Awards",
   "HSJ": "HSJ Awards (health)",
   "DATAC": "Civil Service AI & Data Challenge",
-  "CSAI": "Cabinet Secretary's AI Innovation Award"
+  "CSAI": "Cabinet Secretary's AI Innovation Award",
+  "OPENUK": "OpenUK Awards (open technology)"
  },
  "events": [
   {
@@ -720,6 +721,53 @@
    ],
    "tbc": false,
    "origin": "approved"
+  },
+  {
+   "uid": "openuk-honours-2026@recognition-portfolio.gov.uk",
+   "summary": "[MILESTONE][OPENUK] OpenUK New Year's Honours List 2026 published",
+   "type": "MILESTONE",
+   "route": "OPENUK",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "desc": "OpenUK says its 6th annual New Year's Honours List will be shared at midnight on 31 December (organiser page, read 29 Nov 2026). Not a nomination route: OpenUK chooses the people listed.",
+   "categories": [
+    "Recognition",
+    "Milestone",
+    "OpenUK Awards"
+   ],
+   "status": "CONFIRMED",
+   "url": "https://openuk.uk/honours",
+   "color": "teal",
+   "rrule": "",
+   "alarms": [
+    "-P1D"
+   ],
+   "tbc": false,
+   "origin": "approved"
+  },
+  {
+   "uid": "openuk-cycle-watch-2027@recognition-portfolio.gov.uk",
+   "summary": "[WATCH][OPENUK] Check for the OpenUK Awards 2027 nomination window",
+   "type": "WATCH",
+   "route": "OPENUK",
+   "start": "2027-06-01",
+   "end": "2027-06-02",
+   "desc": "Portfolio monitoring reminder, not a deadline. No 2027 dates were published when the organiser page was read on 29 Nov 2026. Past windows opened 9 Jul 2024, 10 Jul 2025 and 6 Aug 2026, and closed mid-September each year. Open technology projects, organisations and people can self-nominate; there is no public sector category, so government open source enters the general categories (for example Open Source Software, Governance or Community).",
+   "categories": [
+    "Recognition",
+    "Watch",
+    "OpenUK Awards",
+    "Date-TBC"
+   ],
+   "status": "CONFIRMED",
+   "url": "https://openuk.uk/awards/",
+   "color": "teal",
+   "rrule": "FREQ=MONTHLY;COUNT=4",
+   "alarms": [
+    "-P7D"
+   ],
+   "tbc": true,
+   "origin": "approved"
   }
  ],
  "split": {
@@ -793,7 +841,8 @@
     "csa-shortlist-2027@recognition-portfolio.gov.uk",
     "bda-finalists-2027@recognition-portfolio.gov.uk",
     "ethnicity-winners-2026@recognition-portfolio.gov.uk",
-    "lgc-shortlist-2027@recognition-portfolio.gov.uk"
+    "lgc-shortlist-2027@recognition-portfolio.gov.uk",
+    "openuk-honours-2026@recognition-portfolio.gov.uk"
    ]
   },
   "Recognition_Ongoing_Recognition.ics": {
@@ -820,7 +869,8 @@
     "ethnicity-cycle-watch-2027@recognition-portfolio.gov.uk",
     "nda-cycle-watch-2027@recognition-portfolio.gov.uk",
     "datac-cycle-watch-2027@recognition-portfolio.gov.uk",
-    "csai-window-watch-2026@recognition-portfolio.gov.uk"
+    "csai-window-watch-2026@recognition-portfolio.gov.uk",
+    "openuk-cycle-watch-2027@recognition-portfolio.gov.uk"
    ]
   },
   "UK_Honours.ics": {
@@ -893,6 +943,13 @@
    "name": "Cabinet Secretary's AI Innovation Award",
    "uids": [
     "csai-window-watch-2026@recognition-portfolio.gov.uk"
+   ]
+  },
+  "OpenUK_Awards.ics": {
+   "name": "OpenUK Awards",
+   "uids": [
+    "openuk-honours-2026@recognition-portfolio.gov.uk",
+    "openuk-cycle-watch-2027@recognition-portfolio.gov.uk"
    ]
   }
  },
@@ -1048,6 +1105,25 @@
    "reminders": "Yes (new)",
    "release": "v2026.11.22.18",
    "status": "Approved and released"
+  },
+  {
+   "id": "CR-009",
+   "route": "OPENUK",
+   "field": "New route; two new logical events",
+   "old": "(none)",
+   "new": "OpenUK Awards route, a 2027 watch reminder and the 31 Dec 2026 Honours List milestone",
+   "source": "https://openuk.uk/awards/",
+   "verified": "2026-11-29",
+   "evidence": "Verified (organiser awards and honours pages, read 29 Nov 2026)",
+   "class": "C2 Material",
+   "impact": "Adds route OPENUK with its own split calendar; Watch and Milestones splits gain one UID each; no existing event changes",
+   "owner": "Calendar owner (role)",
+   "approver": "Service owner, 29 Nov 2026 (standing instruction to release verified dates)",
+   "uid": "openuk-cycle-watch-2027@recognition-portfolio.gov.uk",
+   "recurrence": "Yes (monthly, 4 times)",
+   "reminders": "Yes (new)",
+   "release": "v2026.11.29.20",
+   "status": "Approved and released"
   }
  ],
  "historical": [
@@ -1098,6 +1174,24 @@
    "date": "2026-08-03",
    "label": "British Diversity Awards 2027 nominations opened",
    "basis": "Organiser key-dates page"
+  },
+  {
+   "route": "OPENUK",
+   "date": "2026-08-06",
+   "label": "OpenUK Awards 2026 nominations opened",
+   "basis": "Organiser awards page, read 29 Nov 2026"
+  },
+  {
+   "route": "OPENUK",
+   "date": "2026-09-13",
+   "label": "OpenUK Awards 2026 nominations closed (midnight UK)",
+   "basis": "Organiser awards page, read 29 Nov 2026"
+  },
+  {
+   "route": "OPENUK",
+   "date": "2026-11-05",
+   "label": "OpenUK Awards 2026 ceremony, House of Commons",
+   "basis": "Organiser awards page, read 29 Nov 2026"
   }
  ],
  "agg": {
@@ -1434,8 +1528,14 @@
   {
    "v": "v2026.11.24.19",
    "date": "2026-11-24",
-   "status": "Current",
+   "status": "Superseded",
    "notes": "Maintenance release. Dependency updates merged on 22 to 24 November left two versions of the lint and accessibility tools in the build file, which stopped every automated check and publish (D51); fixed, with a new duplicate-key check that runs before anything is installed. Tools updated to ESLint 10 and axe-core 4.14, whose stricter rules removed two pieces of dead code (D52). No content or calendar changes; sources were last verified on 22 November 2026."
+  },
+  {
+   "v": "v2026.11.29.20",
+   "date": "2026-11-29",
+   "status": "Current",
+   "notes": "Content release. Adds the OpenUK Awards, the main UK awards for open technology, as a route (CR-009): no public sector category exists, so the route explains how government open source can enter the general categories. Adds a June 2027 watch reminder and the 31 December 2026 OpenUK Honours List milestone. Sources for other routes unchanged since 22 November 2026."
   }
  ],
  "public_winners": [
@@ -2432,6 +2532,15 @@
    "Recipients chosen by trustees; no public nominations or dates published (19 Oct 2026)",
    "2026-11-22",
    90,
+   "Verified"
+  ],
+  [
+   "OPENUK",
+   "OpenUK (awards team)",
+   "https://openuk.uk/awards/",
+   "2026 timetable (open 6 Aug, close 13 Sep midnight UK, ceremony 5 Nov at the House of Commons); 10 categories, none for the public sector; self-nomination welcome; UK residence rule for individuals. No 2027 dates published (29 Nov 2026)",
+   "2026-11-29",
+   30,
    "Verified"
   ]
  ],

@@ -170,7 +170,7 @@ V.connect_brand.after = () => { $$("[data-logo]").forEach(b=>b.onclick=()=>saveF
 
 /* ---- Brand deck: awards, recognition types and how-to, built from portal data ---- */
 function DECK(){ const kinds={}; METHODS.forEach(m=>{ (kinds[m[2]]=kinds[m[2]]||[]).push(m[1]); }); const nd=nextDeadlines(6);
-  const grp=[["Civil Service and profession awards",["CSA","CSAI","DATAC","AIG"]],["Diversity and inclusion awards",["EA","BDA","NDA"]],["Public sector schemes",["IESE","LGC","MJ","SPSA","HSJ"]],["Honours and internal",["HONOURS","INTERNAL"]]];
+  const grp=[["Civil Service and profession awards",["CSA","CSAI","DATAC","AIG"]],["Diversity and inclusion awards",["EA","BDA","NDA"]],["Public sector schemes",["IESE","LGC","MJ","SPSA","HSJ"]],["Open technology awards",["OPENUK"]],["Honours and internal",["HONOURS","INTERNAL"]]];
   return [
     {t:"Awards and Recognition Hub", s:"Notice it. Say it. Make it count.", b:[C.northStar.promise], kind:"title"},
     {t:"Why recognition matters", b:C.northStar.pillars.map(p=>p.t+": "+p.d)},

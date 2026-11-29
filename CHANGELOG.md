@@ -2,6 +2,14 @@
 
 The full log, with notes for every release since v2026.10.17.1, lives in `data/portal-data.json` (`releases`). The Hub shows it under *Build hub › Release log*.
 
+## v2026.11.29.20 (29 November 2026)
+
+- **New route: OpenUK Awards (CR-009).** These are the main UK awards for open technology. There is no public sector category, so the route explains how government open source can enter the general categories (Open Source Software, Governance, Community and others). Self-nomination is welcome.
+- **Calendar.** A monthly watch reminder from 1 June 2027 (no 2027 dates published yet) and the OpenUK New Year's Honours List milestone on 31 December 2026. Both go into a new *OpenUK Awards* calendar file as well as the Watch and Milestones files.
+- **Where it shows.** Route register (R21), At a glance, the route finder, the knowledge graph and a new *Open technology awards* group.
+- **Sources.** OpenUK's awards and honours pages, read 29 November 2026. Other routes are unchanged since 22 November 2026.
+- **Checks.** Build, lint, unit tests, smoke tests at 1280 px light and 390 px dark (118 pages, 77 deliberate breaks caught), five widths in both schemes, accessibility (236 views, 0 serious) and search evaluation all pass. The new cards were inspected visually at 1280 px light and 390 px dark.
+
 ## v2026.11.24.19 (24 November 2026)
 
 - **Fixed: every check and publish had stopped (D51).** Merged dependency updates left `axe-core` and `eslint` listed twice in `package.json`, so `npm ci` refused it. One version of each is kept and the lockfile regenerated. A new duplicate-key check runs before any install.

@@ -1,7 +1,7 @@
 /* ================= Release 7: architecture (SAD, HLD, LLD), what's new, finder routes ================= */
 Object.assign(ICON, {arch:'<rect x="3" y="3" width="7" height="5" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="8.5" y="16" width="7" height="5" rx="1"/><path d="M6.5 8v3h11V8M12 11v5"/>', news:'<path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v8a2 2 0 0 1-2 2"/><path d="M7 9h7M7 12h7M7 15h4"/>'});
 Object.assign(TAB_ICON, {arch:"arch", news:"news"});
-FINDER.push(["R14",["ind","team"],["innov"],["external"],"CSAI"],["R15",["ind","team"],["innov","analysis"],["external"],"DATAC"],["R16",["team"],["innov","place"],["external"],"IESE"],["R17",["team"],["place"],["external"],"LGC"],["R18",["team"],["place"],["external"],"MJ"],["R19",["ind","team"],["place"],["external"],"SPSA"],["R20",["team"],["place"],["external"],"HSJ"]);
+FINDER.push(["R14",["ind","team"],["innov"],["external"],"CSAI"],["R15",["ind","team"],["innov","analysis"],["external"],"DATAC"],["R16",["team"],["innov","place"],["external"],"IESE"],["R17",["team"],["place"],["external"],"LGC"],["R18",["team"],["place"],["external"],"MJ"],["R19",["ind","team"],["place"],["external"],"SPSA"],["R20",["team"],["place"],["external"],"HSJ"],["R21",["ind","team","vol"],["innov","collab","community"],["external"],"OPENUK"]);
 
 // Components: [id, component, responsibility, key functions, data, checks]
 const ARCH_COMP = [
