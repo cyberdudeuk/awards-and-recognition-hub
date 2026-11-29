@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Awards and Recognition Hub",
-  "version": "v2026.11.29.20",
+  "version": "v2026.11.29.21",
   "build_date": "2026-11-29",
   "source_verified": "2026-11-22",
   "calname": "Awards and Recognition Hub",
@@ -1534,8 +1534,14 @@
   {
    "v": "v2026.11.29.20",
    "date": "2026-11-29",
-   "status": "Current",
+   "status": "Superseded",
    "notes": "Content release. Adds the OpenUK Awards, the main UK awards for open technology, as a route (CR-009): no public sector category exists, so the route explains how government open source can enter the general categories. Adds a June 2027 watch reminder and the 31 December 2026 OpenUK Honours List milestone. Sources for other routes unchanged since 22 November 2026."
+  },
+  {
+   "v": "v2026.11.29.21",
+   "date": "2026-11-29",
+   "status": "Current",
+   "notes": "Maintenance release. The Ethnicity Awards nomination-process page, blocked by a bot check on 22 November, was read again: every date matches the Hub, so no event changes. Closes the staleness report for EA. No other content changes."
   }
  ],
  "public_winners": [
@@ -2403,10 +2409,10 @@
    "EA",
    "Ethnicity Awards",
    "https://www.ethnicityawards.com/nomination-process/",
-   "Shortlist; ceremony; next-cycle opening; categories. 22 Nov 2026: the page sits behind an automated bot check and could not be re-read",
-   "2026-10-17",
+   "Shortlist; ceremony; next-cycle opening; categories. 29 Nov 2026: re-read; dates unchanged (1 May open, 1 June close, 14 July Outstanding Employer, 22 October shortlist); ceremony still \"Autumn 2026\" with no date",
+   "2026-11-29",
    7,
-   "Not re-verified (page blocked a check on 22 Nov 2026)"
+   "Verified (organiser page re-read 29 Nov 2026)"
   ],
   [
    "LGC",

@@ -2,6 +2,11 @@
 
 The full log, with notes for every release since v2026.10.17.1, lives in `data/portal-data.json` (`releases`). The Hub shows it under *Build hub › Release log*.
 
+## v2026.11.29.21 (29 November 2026)
+
+- **Source re-read: Ethnicity Awards.** The organiser's nomination-process page was blocked by a bot check on 22 November. It was read again on 29 November: every date matches the Hub (1 May open, 1 June close, 14 July Outstanding Employer, 22 October shortlist), and the ceremony is still "Autumn 2026" with no date. No calendar or content changes.
+- Clears the staleness report for EA (issue 12).
+
 ## v2026.11.29.20 (29 November 2026)
 
 - **New route: OpenUK Awards (CR-009).** These are the main UK awards for open technology. There is no public sector category, so the route explains how government open source can enter the general categories (Open Source Software, Governance, Community and others). Self-nomination is welcome.
