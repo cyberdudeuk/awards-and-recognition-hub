@@ -210,7 +210,7 @@ function fieldHTML(f, d, wid){ const id=`wf-${wid}-${f.k}`, lab=typeof f.label==
 }
 const SIDE = {
   routeInfo:d=>{ const r=routeByRid(d.route); if(!r) return `<p class="small">Not sure where to send it? <a href="#routes-finder">Use the route finder</a>.</p>`; const code=r[8], g=C.glance.find(x=>x.code===code), dl=nextDeadlineFor(code);
-    return `<div class="row" style="gap:8px">${rIco(code)}<strong>${esc(r[1])}</strong></div><p class="small">${esc(r[4])}</p><p class="small muted">${esc(r[6])}</p>${dl?`<p>${pill("Closes "+fmtLong(dl)+" · "+dayDiff(TODAY,dl)+" days", dayDiff(TODAY,dl)<=7?"warn":"ok")}</p>`:`<p class="small">${esc(r[5])}</p>`}${r[7]?`<p class="small">${link(r[7],"Official criteria")}</p>`:""}${g?`<p class="small"><a href="#routes-glance">At a glance</a></p>`:""}`; },
+    return `<div class="row" style="gap:8px">${rIco(code)}<strong>${esc(r[1])}</strong></div><p class="small">${esc(r[4])}</p><p class="small muted">${esc(r[6])}</p>${dl?`<p>${pill("Closes "+fmtLong(dl)+deadlineEst(code)+" · "+dayDiff(TODAY,dl)+" days", dayDiff(TODAY,dl)<=7?"warn":"ok")}</p>`:`<p class="small">${esc(r[5])}</p>`}${r[7]?`<p class="small">${link(r[7],"Official criteria")}</p>`:""}${g?`<p class="small"><a href="#routes-glance">At a glance</a></p>`:""}`; },
   gateInfo:d=>`<p class="small"><strong>Why these gates?</strong> They come from the portfolio's safeguards: consent first, identity is self-confirmed and never inferred, and recognition stays fair and evidenced.</p><p class="small"><a href="#safeguards-gates">Read the decision gates</a></p>`,
   regInfo:d=>{ const r=D.registry.find(x=>x[0]===d.reg); return r?`<p><strong>${esc(r[1])}</strong></p><p class="small">Expected fields: ${esc(r[3])}</p>${r[2]?`<p>${link(r[2],"Open the source")}</p>`:'<p class="small" style="color:var(--warn)">No authoritative URL held. Find the organiser\'s own page first.</p>'}`:'<p class="small muted">Pick a route to see its source.</p>'; },
   reviewChecks:d=>reviewList(d)
@@ -223,7 +223,7 @@ function reviewList(d){ const L=wordLimit(d), n=starWords(d), all=["o","s","t","
     [/\d/.test(d.r||""), "Result includes a number or measurable outcome", "warn"],
     [!IDENTITY_RX.test(all), IDENTITY_RX.test(all)?`Identity term found ("${(all.match(IDENTITY_RX)||[""])[0]}"): confirm the nominee self-described it and agreed to its use`:"No identity statements", "warn"],
     [(all.match(SUPERLATIVE_RX)||[]).length<=2, `${(all.match(SUPERLATIVE_RX)||[]).length} superlative(s): back each with evidence`, "warn"],
-    [PROTECT.rules.deadlineOpen({},d), (()=>{ const dl=nextDeadlineFor(routeCode(d.route)); return dl?"Deadline "+fmtLong(dl)+" ("+dayDiff(TODAY,dl)+" days)":"No calendar deadline for this route"; })()],
+    [PROTECT.rules.deadlineOpen({},d), (()=>{ const dl=nextDeadlineFor(routeCode(d.route)); return dl?"Deadline "+fmtLong(dl)+deadlineEst(routeCode(d.route))+" ("+dayDiff(TODAY,dl)+" days)":"No calendar deadline for this route"; })()],
     [["c_consent","c_identity","c_approval","c_rules","c_credit"].every(k=>d[k]), "Consent and eligibility gates passed"]
   ];
   return `<ul class="plain rchk">${items.map(([ok,t,sev])=>`<li class="row" style="gap:8px;align-items:flex-start">${sIco(ok?"ok":sev==="warn"?"warn":"bad")}<span class="small">${esc(t)}</span></li>`).join("")}</ul>`; }
