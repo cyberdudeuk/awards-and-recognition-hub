@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Awards and Recognition Hub",
-  "version": "v2026.11.30.22",
+  "version": "v2026.11.30.23",
   "build_date": "2026-11-29",
   "source_verified": "2026-11-22",
   "calname": "Awards and Recognition Hub",
@@ -1546,8 +1546,14 @@
   {
    "v": "v2026.11.30.22",
    "date": "2026-11-30",
-   "status": "Current",
+   "status": "Superseded",
    "notes": "Publishing no longer depends on a private list of names. A new name check stops the build on any name-like phrase that is not on the approved list of award, organisation and place names, unless it sits in a winner record with a public source link. This answers review finding PR12: the old scan worked only when a secret held the list, and the list itself was personal data. No content changes."
+  },
+  {
+   "v": "v2026.11.30.23",
+   "date": "2026-11-30",
+   "status": "Current",
+   "notes": "Maintenance release. The Civil Service Awards, British Diversity Awards and Analysis in Government Awards pages were re-read: everything matches the Hub, so no event changes. Closes the staleness report for CSA, BDA and AIG. No other content changes."
   }
  ],
  "public_winners": [
@@ -2397,19 +2403,19 @@
    "CSA",
    "Civil Service Awards (awards team)",
    "https://www.civilserviceawards.com/",
-   "Closing date and time; shortlist month; ceremony month; categories. 22 Nov 2026: page says 2026 nominations are closed; it no longer states the shortlist or ceremony month, so both stay TENTATIVE",
-   "2026-11-22",
+   "Closing date and time; shortlist month; ceremony month; categories. 30 Nov 2026: re-read; 2026 nominations still shown as closed; no shortlist or ceremony month, so both stay TENTATIVE; the categories page link remains and the organisers say the categories are being refreshed",
+   "2026-11-30",
    7,
-   "Verified"
+   "Verified (organiser page re-read 30 Nov 2026)"
   ],
   [
    "BDA",
    "British Diversity Awards",
    "https://www.britishdiversityawards.com/keydates2026",
-   "Open, close, finalists, winners; categories. 22 Nov 2026: nominations closed 20 Nov 2026 with no extension; finalists 14 Jan 2027; winners 17 Mar 2027",
-   "2026-11-22",
+   "Open, close, finalists, winners; categories. 30 Nov 2026: re-read; dates unchanged (open 3 Aug, close 20 Nov 2026, finalists 14 Jan 2027, winners 17 Mar 2027); the page notes the deadlines may change",
+   "2026-11-30",
    7,
-   "Verified"
+   "Verified (organiser page re-read 30 Nov 2026)"
   ],
   [
    "EA",
@@ -2487,10 +2493,10 @@
    "AIG",
    "Government Analysis Function",
    "https://analysisfunction.civilservice.gov.uk/aig-awards-hub/",
-   "Closed. 22 Nov 2026: the page now gives the deadline as 23:55 Friday 16 October (the 23 October date read on 17 Oct 2026 is kept as the release record); shortlist \"before Christmas\"",
-   "2026-11-22",
+   "Closed. 30 Nov 2026: re-read; still closed, original deadline 23:55 Friday 16 October (the 23 October date read on 17 Oct 2026 is kept as the release record); shortlist \"before Christmas\"; no ceremony date",
+   "2026-11-30",
    7,
-   "Verified"
+   "Verified (organiser page re-read 30 Nov 2026)"
   ],
   [
    "NDA",
