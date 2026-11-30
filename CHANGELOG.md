@@ -8,6 +8,7 @@ The full log, with notes for every release since v2026.10.17.1, lives in `data/p
 - The two OpenUK dates are estimates worked out from the 2023 to 2026 rounds. Both are held as TENTATIVE, say "(estimated)" in their titles and in every countdown, and join the OpenUK, Deadlines and Ceremonies calendars (CR-010). Replace them when OpenUK publishes its 2027 dates; the 1 June watch item is the reminder.
 - New self-checks, each with a deliberate break: K64 (an estimated date is never shown as confirmed) and K65 (the OpenUK route has a future close and ceremony in the calendar).
 - Defect found and fixed: the OpenUK countdown was built as a separate page instead of in the Hub, so the Hub had no OpenUK dates to count down to. K65 now fails if the OpenUK close is dropped.
+- Defect found and fixed: merging main into this pull request with "Update branch" left `data/portal-data.json` invalid (one release entry with two `status` and `notes` keys), and the policy scan stopped the build. The file was restored from the branch's last good commit; MAINTENANCE.md now says not to use "Update branch" on data changes.
 
 ## v2026.11.30.23 (30 November 2026)
 
