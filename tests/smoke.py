@@ -17,6 +17,12 @@ def main(width=1280, scheme="light"):
         pg.on("console", lambda m: errs.append(m.text) if m.type == "error" else None)
         pg.on("pageerror", lambda e: errs.append(str(e)))
         pg.goto(url); pg.wait_for_function("window.__ROP"); settle(pg)
+        # D54: never test a build that does not match the data (a failed build leaves the old _site behind)
+        import json as _j
+        want = _j.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data/portal-data.json"), encoding="utf8"))["meta"]["version"]
+        got = pg.evaluate("window.__ROP.D.meta.version")
+        if got != want:
+            print("smoke: _site is %s but data/portal-data.json is %s; rebuild first" % (got, want)); b.close(); return False
         pg.evaluate("()=>{const d=document.querySelector('#splash'); if(d&&d.close) try{d.close()}catch(e){}}")
         neg = pg.evaluate("window.__ROP.runNegatives()")
         missed = [n["id"] for n in neg if not n["caught"]]
@@ -29,6 +35,14 @@ def main(width=1280, scheme="light"):
             return [...document.querySelectorAll('.fhero .btn')].map(b => { const cs = getComputedStyle(b); const [fg] = L(cs.color), [bg, alpha] = L(cs.backgroundColor);
               const r = (Math.max(fg, bg) + 0.05) / (Math.min(fg, bg) + 0.05); return alpha < 1 || r < 4.5 ? b.textContent.trim() + ' ' + r.toFixed(2) + (alpha < 1 ? ' (see-through background)' : '') : null; }).filter(Boolean); }""")
         if low: bad.append("hero buttons below AA on a gradient: %s" % low)
+        # D55: every "CR-" in a calendar status names a change record that covers that event
+        go(pg, url, "#calendar-agenda")
+        badcr = pg.evaluate("""() => { const D = window.__ROP.D, out = [];
+            document.querySelectorAll('#panel tbody tr').forEach(tr => { const t = tr.innerText; const m = t.match(/Organiser date \\((?:added|corrected), (CR-\\d+)\\)/);
+              if (!m) return; const e = D.events.find(ev => t.includes(ev.uid.split('@')[0])); const c = D.changes.find(x => x.id === m[1]);
+              if (!e || !c || !(c.uid === e.uid || (c.uids || []).includes(e.uid))) out.push(m[1] + ' on ' + (e ? e.uid : t.slice(0, 40))); });
+            return out; }""")
+        if badcr: bad.append("calendar status names the wrong change record: %s" % badcr[:5])
         rs = routes(pg)
         for s, t in rs:
             go(pg, url, "#%s-%s" % (s, t))

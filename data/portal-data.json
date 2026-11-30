@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Awards and Recognition Hub",
-  "version": "v2026.11.30.24",
-  "build_date": "2026-11-29",
+  "version": "v2026.11.30.25",
+  "build_date": "2026-11-30",
   "source_verified": "2026-11-22",
   "calname": "Awards and Recognition Hub",
   "caldesc": "Verified award deadlines and ceremonies plus clearly labelled preparation and monitoring reminders. Dates marked TBC or WATCH are not verified award deadlines.",
@@ -705,7 +705,7 @@
    "route": "DATAC",
    "start": "2026-12-10",
    "end": "2026-12-11",
-   "desc": "Official date: applications for the 2026 to 2027 programme close on Thursday 10 December 2026 (challenge site, read 22 Nov 2026; no closing time is given, so submit during the day). Open to anyone whatever their role, discipline, seniority or employer; every entrant needs line-manager approval. Workshops follow in February to March 2027.",
+   "desc": "Official date: applications for the 2026 to 2027 programme close at 6pm on Thursday 10 December 2026 (challenge FAQ, read 30 Nov 2026). Open to civil servants in every role, grade and profession, and other central government staff; every entrant, including each co-submitter, needs line-manager approval. Up to 300 words on skills and motivation, and up to 400 words per idea. Workshops follow in February to March 2027.",
    "categories": [
     "Recognition",
     "Deadline",
@@ -819,6 +819,125 @@
     "-P14D",
     "-P7D"
    ]
+  },
+  {
+   "route": "DATAC",
+   "url": "https://datachallenge.uk/about/",
+   "rrule": "",
+   "tbc": true,
+   "origin": "approved",
+   "color": "slateblue",
+   "uid": "datac-workshops-2027@recognition-portfolio.gov.uk",
+   "summary": "[MILESTONE][DATAC] AI & Data Challenge workshops begin (February to March 2027)",
+   "type": "MILESTONE",
+   "start": "2027-02-01",
+   "end": "2027-02-02",
+   "status": "TENTATIVE",
+   "desc": "Official timeline: workshops run in February to March 2027; no exact days are published. Longlisted idea originators meet departmental staff and sponsors to test and refine ideas. Planning placeholder for the start of February.",
+   "categories": [
+    "Recognition",
+    "Milestone",
+    "Civil Service AI & Data Challenge",
+    "Date-TBC"
+   ],
+   "alarms": [
+    "-P7D"
+   ]
+  },
+  {
+   "route": "DATAC",
+   "url": "https://datachallenge.uk/faq/",
+   "rrule": "",
+   "tbc": false,
+   "origin": "approved",
+   "color": "slateblue",
+   "uid": "datac-team-submission-2027@recognition-portfolio.gov.uk",
+   "summary": "[DEADLINE][DATAC] AI & Data Challenge team submissions to the judges due",
+   "type": "DEADLINE",
+   "start": "2027-03-25",
+   "end": "2027-03-26",
+   "status": "CONFIRMED",
+   "desc": "Official date: after the workshops, nascent teams submit a combined proposal to the judging panel by 25 March 2027 (challenge FAQ, read 30 Nov 2026). Judges look for evidence that relevant departmental staff support the idea.",
+   "categories": [
+    "Recognition",
+    "Deadline",
+    "Civil Service AI & Data Challenge"
+   ],
+   "alarms": [
+    "-P14D",
+    "-P3D"
+   ]
+  },
+  {
+   "route": "DATAC",
+   "url": "https://datachallenge.uk/about/",
+   "rrule": "",
+   "tbc": false,
+   "origin": "approved",
+   "color": "slateblue",
+   "uid": "datac-semifinalists-2027@recognition-portfolio.gov.uk",
+   "summary": "[MILESTONE][DATAC] AI & Data Challenge: eight Semi-Finalists announced",
+   "type": "MILESTONE",
+   "start": "2027-05-05",
+   "end": "2027-05-06",
+   "status": "CONFIRMED",
+   "desc": "Official date: the eight Semi-Finalist ideas are published on 5 May 2027 and teams are formed around them (challenge site, read 30 Nov 2026).",
+   "categories": [
+    "Recognition",
+    "Milestone",
+    "Civil Service AI & Data Challenge"
+   ],
+   "alarms": [
+    "-P1D"
+   ]
+  },
+  {
+   "route": "DATAC",
+   "url": "https://datachallenge.uk/about/",
+   "rrule": "",
+   "tbc": false,
+   "origin": "approved",
+   "color": "slateblue",
+   "uid": "datac-semifinals-2027@recognition-portfolio.gov.uk",
+   "summary": "[MILESTONE][DATAC] AI & Data Challenge hackathon Semi-Finals",
+   "type": "MILESTONE",
+   "start": "2027-05-19",
+   "end": "2027-05-21",
+   "status": "CONFIRMED",
+   "desc": "Official dates: hackathons and Semi-Finals on 19 and 20 May 2027; each team attends one of the two days, builds a working model in the morning and presents to the judges in the afternoon (challenge FAQ, read 30 Nov 2026).",
+   "categories": [
+    "Recognition",
+    "Milestone",
+    "Civil Service AI & Data Challenge"
+   ],
+   "alarms": [
+    "-P14D",
+    "-P2D"
+   ]
+  },
+  {
+   "route": "DATAC",
+   "url": "https://datachallenge.uk/about/",
+   "rrule": "",
+   "tbc": false,
+   "origin": "approved",
+   "color": "slateblue",
+   "uid": "datac-finale-2027@recognition-portfolio.gov.uk",
+   "summary": "[CEREMONY][DATAC] AI & Data Challenge: Grand Finale",
+   "type": "CEREMONY",
+   "start": "2027-07-07",
+   "end": "2027-07-08",
+   "status": "CONFIRMED",
+   "desc": "Official date: the four finalist teams present to senior leaders on 7 July 2027 and the winner receives £50,000 of development support (challenge site, read 30 Nov 2026).",
+   "categories": [
+    "Recognition",
+    "Ceremony",
+    "Civil Service AI & Data Challenge"
+   ],
+   "alarms": [
+    "-P14D",
+    "-P2D"
+   ]
   }
  ],
  "split": {
@@ -873,7 +992,8 @@
     "spsa-ceremony-2026@recognition-portfolio.gov.uk",
     "iese-ceremony-2027@recognition-portfolio.gov.uk",
     "hsj-ceremony-2026@recognition-portfolio.gov.uk",
-    "openuk-ceremony-2027@recognition-portfolio.gov.uk"
+    "openuk-ceremony-2027@recognition-portfolio.gov.uk",
+    "datac-finale-2027@recognition-portfolio.gov.uk"
    ]
   },
   "Recognition_Deadlines.ics": {
@@ -885,7 +1005,8 @@
     "iese-deadline-2027@recognition-portfolio.gov.uk",
     "kavs-deadline-2027@recognition-portfolio.gov.uk",
     "datac-deadline-2026@recognition-portfolio.gov.uk",
-    "openuk-deadline-2027@recognition-portfolio.gov.uk"
+    "openuk-deadline-2027@recognition-portfolio.gov.uk",
+    "datac-team-submission-2027@recognition-portfolio.gov.uk"
    ]
   },
   "Recognition_Milestones.ics": {
@@ -895,7 +1016,10 @@
     "bda-finalists-2027@recognition-portfolio.gov.uk",
     "ethnicity-winners-2026@recognition-portfolio.gov.uk",
     "lgc-shortlist-2027@recognition-portfolio.gov.uk",
-    "openuk-honours-2026@recognition-portfolio.gov.uk"
+    "openuk-honours-2026@recognition-portfolio.gov.uk",
+    "datac-workshops-2027@recognition-portfolio.gov.uk",
+    "datac-semifinalists-2027@recognition-portfolio.gov.uk",
+    "datac-semifinals-2027@recognition-portfolio.gov.uk"
    ]
   },
   "Recognition_Ongoing_Recognition.ics": {
@@ -989,7 +1113,12 @@
    "name": "Civil Service AI & Data Challenge",
    "uids": [
     "datac-cycle-watch-2027@recognition-portfolio.gov.uk",
-    "datac-deadline-2026@recognition-portfolio.gov.uk"
+    "datac-deadline-2026@recognition-portfolio.gov.uk",
+    "datac-workshops-2027@recognition-portfolio.gov.uk",
+    "datac-team-submission-2027@recognition-portfolio.gov.uk",
+    "datac-semifinalists-2027@recognition-portfolio.gov.uk",
+    "datac-semifinals-2027@recognition-portfolio.gov.uk",
+    "datac-finale-2027@recognition-portfolio.gov.uk"
    ]
   },
   "Cabinet_Secretarys_AI_Innovation_Award.ics": {
@@ -1197,7 +1326,37 @@
    "recurrence": "No",
    "reminders": "Yes (new)",
    "release": "v2026.11.30.24",
-   "status": "Approved and released"
+   "status": "Approved and released",
+   "uids": [
+    "openuk-deadline-2027@recognition-portfolio.gov.uk",
+    "openuk-ceremony-2027@recognition-portfolio.gov.uk"
+   ]
+  },
+  {
+   "id": "CR-011",
+   "route": "DATAC",
+   "field": "Five new logical events; route timing, organisers, source and deadline description",
+   "old": "Route row said the 2026 to 2027 cycle was not published; organisers listed GDS and ONS; no time on the 10 Dec deadline",
+   "new": "2026 to 2027 timeline: workshops Feb to Mar 2027 (TENTATIVE), team submissions 25 Mar, Semi-Finalists 5 May, Semi-Finals 19 and 20 May, Grand Finale 7 Jul 2027; deadline 6pm 10 Dec 2026; organisers DCMS, Cabinet Office, NTT DATA and Global Government Forum",
+   "source": "https://datachallenge.uk/about/",
+   "verified": "2026-11-30",
+   "evidence": "Verified (challenge About and FAQ pages read 30 Nov 2026)",
+   "class": "C2 Material",
+   "impact": "AI & Data Challenge split gains five UIDs; Milestones, Deadlines and Ceremonies splits gain theirs; no existing UID changes",
+   "owner": "Calendar owner (role)",
+   "approver": "Pending: service owner to approve by merging the pull request",
+   "uid": "datac-team-submission-2027@recognition-portfolio.gov.uk",
+   "recurrence": "No",
+   "reminders": "Yes (new)",
+   "release": "v2026.11.30.25",
+   "status": "Proposed in pull request",
+   "uids": [
+    "datac-workshops-2027@recognition-portfolio.gov.uk",
+    "datac-team-submission-2027@recognition-portfolio.gov.uk",
+    "datac-semifinalists-2027@recognition-portfolio.gov.uk",
+    "datac-semifinals-2027@recognition-portfolio.gov.uk",
+    "datac-finale-2027@recognition-portfolio.gov.uk"
+   ]
   }
  ],
  "historical": [
@@ -1632,8 +1791,14 @@
   {
    "v": "v2026.11.30.24",
    "date": "2026-11-30",
-   "status": "Current",
+   "status": "Superseded",
    "notes": "The OpenUK Awards 2027 countdown is now in the Hub. Two estimated dates join the calendar, both TENTATIVE: nominations close Sunday 12 Sep 2027 and the ceremony around Thursday 4 Nov 2027, worked out from the 2023 to 2026 rounds. Every countdown says \"estimated\" for them until OpenUK publishes its dates (CR-010)."
+  },
+  {
+   "v": "v2026.11.30.25",
+   "date": "2026-11-30",
+   "status": "Current",
+   "notes": "The Civil Service AI & Data Challenge 2026 to 2027 in full: applications close at 6pm on Thursday 10 December 2026, and the calendar now carries the workshops (February to March 2027, tentative), team submissions (25 March), Semi-Finalists (5 May), Semi-Finals (19 and 20 May) and Grand Finale (7 July 2027). The route row no longer says the cycle is unpublished, and the organisers are corrected to DCMS, Cabinet Office, NTT DATA and Global Government Forum (CR-011)."
   }
  ],
  "public_winners": [
@@ -2553,10 +2718,10 @@
   ],
   [
    "DATAC",
-   "Cabinet Office, GDS, Global Government Forum, NTT DATA, ONS",
+   "DCMS, Cabinet Office, NTT DATA, Global Government Forum",
    "https://datachallenge.uk/",
-   "Programme 2026 to 2027: opened Mon 2 Nov 2026, applications close Thu 10 Dec 2026 (no time given); line-manager approval needed",
-   "2026-11-22",
+   "Programme 2026 to 2027: opened Mon 2 Nov 2026; applications close 6pm Thu 10 Dec 2026; workshops Feb to Mar 2027; team submissions due 25 Mar 2027; Semi-Finalists announced 5 May; Semi-Finals 19 and 20 May; Grand Finale 7 Jul 2027; line-manager approval needed",
+   "2026-11-30",
    14,
    "Verified"
   ],

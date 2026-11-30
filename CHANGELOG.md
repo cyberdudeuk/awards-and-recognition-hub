@@ -2,6 +2,17 @@
 
 The full log, with notes for every release since v2026.10.17.1, lives in `data/portal-data.json` (`releases`). The Hub shows it under *Build hub › Release log*.
 
+
+## v2026.11.30.25 (30 November 2026)
+
+- **Civil Service AI & Data Challenge 2026 to 2027 in full (CR-011).** Applications close at 6pm on Thursday 10 December 2026. The calendar adds:
+  - workshops, February to March 2027 (tentative)
+  - team submissions due, 25 March
+  - Semi-Finalists announced, 5 May
+  - Semi-Finals, 19 and 20 May
+  - Grand Finale, 7 July 2027
+- **Corrections.** The route row no longer says the cycle is unpublished, and the organisers now read DCMS, Cabinet Office, NTT DATA and Global Government Forum. Source read on 30 November 2026.
+- **D54.** The smoke test refuses to run against a build that does not match the data.
 ## v2026.11.30.24 (30 November 2026)
 
 - **OpenUK Awards 2027 countdown in the Hub.** Every route's at-a-glance card now counts down to its next nominations close and ceremony, with the status beside each. OpenUK shows 286 days to the estimated close (Sunday 12 September 2027) and 339 days to the estimated ceremony (Thursday 4 November 2027).

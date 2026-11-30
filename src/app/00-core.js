@@ -44,7 +44,10 @@ function statusOf(e){
   if (e.origin==="candidate") return {k:"candidate", t:"Candidate, awaiting approval", c:"warn"};
   if (["PREP","WATCH","ONGOING"].includes(e.type)) return {k:"control", t:"Portfolio control", c:"info"};
   if (e.tbc) return {k:"tbc", t:"Date TBC (tentative)", c:"mute"};
-  return {k:"organiser", t:e.origin==="corrected"?"Organiser date (corrected, CR-003)":e.origin==="approved"?"Organiser date (added, CR-002)":"Organiser date", c:"ok"};
+  /* D55: name the change record that actually covers this event, never a fixed one */
+  const crs=(D.changes||[]).filter(c=>c.uid===e.uid || (c.uids||[]).includes(e.uid)).map(c=>c.id);
+  const cr=crs.length?", "+crs[crs.length-1]:"";
+  return {k:"organiser", t:e.origin==="corrected"?"Organiser date (corrected"+cr+")":e.origin==="approved"?"Organiser date (added"+cr+")":"Organiser date", c:"ok"};
 }
 function rr(e){ const o={}; (e.rrule||"").split(";").filter(Boolean).forEach(p=>{const [k,v]=p.split("="); o[k]=v;}); return o; }
 function occurrences(e){
