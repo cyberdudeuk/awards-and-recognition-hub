@@ -55,7 +55,7 @@ tests/                  smoke + negatives, widths, axe-core, search evaluation, 
 ```bash
 pip install -r requirements.txt && python -m playwright install chromium
 npm ci
-python build.py                          # NAME_SCAN_LIST unset: the page reports K20 "scan not run"
+python build.py                          # the name check always runs; NAME_GUARD_SHOW=1 lists anything it stops on
 npm run lint                             # ESLint on the assembled bundle; warnings fail
 python tools/policy_scan.py --selftest && python tools/policy_scan.py
 ALLOW_UNSCANNED=1 python tests/smoke.py 1280 light
@@ -63,7 +63,7 @@ python tests/widths.py && python tests/a11y.py && python tests/eval_search.py &&
 python tools/visual_inspect.py                  # screenshots of every page, 1280/853/390 px, light and dark
 ```
 
-**Private inputs never enter this repository.** The source tracker, packs and the list of removed identifiers stay private. CI receives the list only as the `NAME_SCAN_LIST` secret. The Pages workflow refuses to publish without it (`REQUIRE_SCAN=1`).
+**Nobody is named unless a public source named them first.** The build stops on any name-like phrase that is not on the approved list (`data/approved-names.json`: awards, organisations, places and interface wording, never a person), unless it sits in a winner record with a public source link (`tools/name_guard.py`). New award or organisation names are approved by adding them to that file in a pull request. **Private inputs never enter this repository.** The source tracker and packs stay private. An optional `NAME_SCAN_LIST` secret can add names that must never appear at all; publishing no longer depends on it. The Pages workflow refuses to publish whenever the name check stops the build.
 
 ## Transparency: schedule, roadmap and backlog
 

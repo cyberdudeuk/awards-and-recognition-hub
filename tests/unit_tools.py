@@ -37,7 +37,16 @@ class Build(unittest.TestCase):
 
     def test_scan_not_run(self):
         os.environ.pop("NAME_SCAN_LIST", None); os.environ.pop("NAME_SCAN_FILE", None)
-        self.assertEqual(build.scan("anything"), -1)
+        self.assertEqual(build.scan("anything"), -1)  # no data given: nothing to check names against
+
+    def test_name_guard_runs_without_the_list(self):
+        os.environ.pop("NAME_SCAN_LIST", None); os.environ.pop("NAME_SCAN_FILE", None)
+        self.assertEqual(build.scan("Civil Service Awards", {"public_winners": []}), 0)
+        with self.assertRaises(SystemExit): build.scan("Contact Priya Raman", {"public_winners": []})
+
+    def test_name_guard_selftest(self):
+        sys.path.insert(0, os.path.join(ROOT, "tools")); import name_guard
+        self.assertTrue(name_guard.selftest())
 
     def test_meta_has_no_email(self):
         import json

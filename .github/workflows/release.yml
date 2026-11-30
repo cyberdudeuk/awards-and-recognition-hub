@@ -16,7 +16,7 @@ jobs:
         with: { node-version: '22', cache: npm }
       - run: pip install -r requirements.txt && python -m playwright install --with-deps chromium
       - run: npm ci
-      - env: { NAME_SCAN_LIST: "${{ secrets.NAME_SCAN_LIST }}", REQUIRE_SCAN: "1" }
+      - env: { NAME_SCAN_LIST: "${{ secrets.NAME_SCAN_LIST }}" }
         run: python build.py
       - run: python tools/export_ics.py calendar-pack && (cd calendar-pack && zip -q ../calendar-pack.zip *.ics) && (cd _site && zip -qr ../site.zip .)
       - env: { GH_TOKEN: "${{ github.token }}" }

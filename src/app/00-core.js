@@ -204,7 +204,7 @@ function runChecks(ctx){
   add("K62","The Hub is called by its current name everywhere (title, calendar name, page metadata and text)", nm.title==="Awards and Recognition Hub" && oldHits.length===0, oldHits.length?"Old name found in: "+oldHits.join(", "):(nm.title!=="Awards and Recognition Hub"?"Title is "+(nm.title||"missing"):"Current name only"),"fail","D40");
   const cd=ctx.codes||{}; const codeOk=!!cd.qr && cd.qr.indexOf(nm.title+" | "+ctx.version+" |")===0 && cd.bar===(ctx.codePrefix+"-"+String(ctx.version||"").replace(/^v/,""));
   add("K63","The QR code and barcode carry this release's name and version", codeOk, codeOk?"QR and Code 128 match "+ctx.version:"QR: "+(cd.qr||"missing").slice(0,80)+"; barcode: "+(cd.bar||"missing"),"fail","D41");
-  add("K20","Build-time name scan found no personal names", ctx.buildScan===0, ctx.buildScan===0?"0 matches against the removed-identifier list (list not published)":(ctx.buildScan===-1?"The scan did not run in this build (no identifier list supplied)":"Matches found: "+ctx.buildScan),"fail","D13");
+  add("K20","Build-time name check: nobody is named without a public source", ctx.buildScan===0, ctx.buildScan===0?"Every name-like phrase is on the approved list or sits in a winner record with a public source link; the build stops on any other":(ctx.buildScan===-1?"The check did not run in this build":"Matches found: "+ctx.buildScan),"fail","D13");
   return res;
 }
 function relCodes(){ const q=document.querySelector('.codes svg[aria-label^="QR code: "]'), b=document.querySelector('.codes svg[aria-label^="Barcode (Code 128): "]');
