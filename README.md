@@ -36,7 +36,7 @@ Formerly the **Recognition Opportunities Portal**. Page addresses, saved setting
 - **Recognition methods.** Fair everyday recognition, the boundary between pay and recognition, and proportionality.
 - **Workflows.** Nominate, publish and re-verify. People always send; the Hub never submits anything.
 - **Ask and search.** One ranking runs over the whole Hub. No AI model runs on the page. Ask can hand a grounded prompt to your own assistant.
-- **Assurance.** 63 self-checks run in the page, and each one is proven by a deliberate-break test (77 negatives). The Hub also carries a defect register, an adversarial view, a DPIA, an ATRS decision and a standards register.
+- **Assurance.** 65 self-checks run in the page, and each one is proven by a deliberate-break test (79 negatives). The Hub also carries a defect register, an adversarial view, a DPIA, an ATRS decision and a standards register.
 
 ## How it is built
 

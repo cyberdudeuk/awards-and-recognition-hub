@@ -26,3 +26,6 @@ Every release is tagged. To roll back:
 2. Let the Pages workflow republish.
 
 The `gh-pages` branch history also keeps every published build.
+
+- **Never use GitHub's "Update branch" on a pull request that changes `data/portal-data.json`.** A text merge can join two release entries into one invalid object (30 Nov 2026, PR #23: the policy scan stopped the build with "duplicate JSON key"). Instead, restore the file from the branch's own last good commit, or rebuild the change on current main, and push a new commit. The policy scan is the check that catches it.
+

@@ -2,6 +2,15 @@
 
 The full log, with notes for every release since v2026.10.17.1, lives in `data/portal-data.json` (`releases`). The Hub shows it under *Build hub › Release log*.
 
+## v2026.11.30.24 (30 November 2026)
+
+- **OpenUK Awards 2027 countdown in the Hub.** Every route's at-a-glance card now counts down to its next nominations close and ceremony, with the status beside each. OpenUK shows 286 days to the estimated close (Sunday 12 September 2027) and 339 days to the estimated ceremony (Thursday 4 November 2027).
+- The two OpenUK dates are estimates worked out from the 2023 to 2026 rounds. Both are held as TENTATIVE, say "(estimated)" in their titles and in every countdown, and join the OpenUK, Deadlines and Ceremonies calendars (CR-010). Replace them when OpenUK publishes its 2027 dates; the 1 June watch item is the reminder.
+- `docs/openuk-awards-2027-plan.md`: a public copy of the OpenUK Awards 2027 nomination plan (dates, candidates, draft nominations, campaign and volunteer roles), so people without a Claude account can read it. It names the owner only as Em and carries no contact details.
+- New self-checks, each with a deliberate break: K64 (an estimated date is never shown as confirmed) and K65 (the OpenUK route has a future close and ceremony in the calendar).
+- Defect found and fixed: the OpenUK countdown was built as a separate page instead of in the Hub, so the Hub had no OpenUK dates to count down to. K65 now fails if the OpenUK close is dropped.
+- Defect found and fixed: merging main into this pull request with "Update branch" left `data/portal-data.json` invalid (one release entry with two `status` and `notes` keys), and the policy scan stopped the build. The file was restored from the branch's last good commit; MAINTENANCE.md now says not to use "Update branch" on data changes.
+
 ## v2026.11.30.23 (30 November 2026)
 
 - Maintenance release. The Civil Service Awards, British Diversity Awards and Analysis in Government Awards pages were re-read on 30 November. Everything matches the Hub: Civil Service Awards 2026 nominations are still closed with no shortlist or ceremony month (both stay tentative); British Diversity Awards dates are unchanged (finalists 14 January 2027, winners 17 March 2027); Analysis in Government Awards are still closed, with the shortlist "before Christmas". Registry rows CSA, BDA and AIG re-verified; no event or content changes.
