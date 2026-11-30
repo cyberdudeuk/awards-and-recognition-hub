@@ -2,6 +2,11 @@
 
 The full log, with notes for every release since v2026.10.17.1, lives in `data/portal-data.json` (`releases`). The Hub shows it under *Build hub › Release log*.
 
+## v2026.11.30.23 (30 November 2026)
+
+- Maintenance release. The Civil Service Awards, British Diversity Awards and Analysis in Government Awards pages were re-read on 30 November. Everything matches the Hub: Civil Service Awards 2026 nominations are still closed with no shortlist or ceremony month (both stay tentative); British Diversity Awards dates are unchanged (finalists 14 January 2027, winners 17 March 2027); Analysis in Government Awards are still closed, with the shortlist "before Christmas". Registry rows CSA, BDA and AIG re-verified; no event or content changes.
+- Defect found and fixed: none (overdue re-verification, raised by the staleness routine).
+
 ## v2026.11.30.22 (30 November 2026)
 
 - **Name check replaces the private list as the publishing gate.** `tools/name_guard.py` runs in every build. It allows a person's name only inside a winner record with a public source (an https link, a date and a known source type), and stops the build on any other name-like phrase not in `data/approved-names.json`. That file holds 463 phrases for awards, organisations, places and interface wording, and no people. Found phrases are printed only with `NAME_GUARD_SHOW=1`, so a private name never reaches a public log.
