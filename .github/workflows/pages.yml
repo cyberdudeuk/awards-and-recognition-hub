@@ -19,7 +19,7 @@ jobs:
       - run: pip install -r requirements.txt && python -m playwright install --with-deps chromium
       - run: npm ci
       - name: Build with the identifier scan required
-        env: { NAME_SCAN_LIST: "${{ secrets.NAME_SCAN_LIST }}", REQUIRE_SCAN: "1" }
+        env: { NAME_SCAN_LIST: "${{ secrets.NAME_SCAN_LIST }}" }
         run: python build.py
       - run: python tests/smoke.py 1280 light
       - name: Export calendars for subscription (the page's own ICS writer)

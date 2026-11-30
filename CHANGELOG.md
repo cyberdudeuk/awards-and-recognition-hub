@@ -2,6 +2,13 @@
 
 The full log, with notes for every release since v2026.10.17.1, lives in `data/portal-data.json` (`releases`). The Hub shows it under *Build hub › Release log*.
 
+## v2026.11.30.22 (30 November 2026)
+
+- **Name check replaces the private list as the publishing gate.** `tools/name_guard.py` runs in every build. It allows a person's name only inside a winner record with a public source (an https link, a date and a known source type), and stops the build on any other name-like phrase not in `data/approved-names.json`. That file holds 463 phrases for awards, organisations, places and interface wording, and no people. Found phrases are printed only with `NAME_GUARD_SHOW=1`, so a private name never reaches a public log.
+- `NAME_SCAN_LIST` is now optional, for names that must never appear at all. The Pages and release workflows no longer refuse to publish without it.
+- Answers review finding PR12: the old scan worked only when a secret held the list, and the list itself was personal data.
+- Defect found and fixed: the Hub could not publish from 23 to 30 November because the gate depended on a secret that was never set (issue 15). New checks N1 and N2 have deliberate breaks, plus unit tests, and a planted name stops the build.
+
 ## v2026.11.29.21 (29 November 2026)
 
 - **Source re-read: Ethnicity Awards.** The organiser's nomination-process page was blocked by a bot check on 22 November. It was read again on 29 November: every date matches the Hub (1 May open, 1 June close, 14 July Outstanding Employer, 22 October shortlist), and the ceremony is still "Autumn 2026" with no date. No calendar or content changes.

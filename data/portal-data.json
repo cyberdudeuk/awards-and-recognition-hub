@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Awards and Recognition Hub",
-  "version": "v2026.11.29.21",
+  "version": "v2026.11.30.22",
   "build_date": "2026-11-29",
   "source_verified": "2026-11-22",
   "calname": "Awards and Recognition Hub",
@@ -1540,8 +1540,14 @@
   {
    "v": "v2026.11.29.21",
    "date": "2026-11-29",
-   "status": "Current",
+   "status": "Superseded",
    "notes": "Maintenance release. The Ethnicity Awards nomination-process page, blocked by a bot check on 22 November, was read again: every date matches the Hub, so no event changes. Closes the staleness report for EA. No other content changes."
+  },
+  {
+   "v": "v2026.11.30.22",
+   "date": "2026-11-30",
+   "status": "Current",
+   "notes": "Publishing no longer depends on a private list of names. A new name check stops the build on any name-like phrase that is not on the approved list of award, organisation and place names, unless it sits in a winner record with a public source link. This answers review finding PR12: the old scan worked only when a secret held the list, and the list itself was personal data. No content changes."
   }
  ],
  "public_winners": [

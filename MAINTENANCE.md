@@ -13,7 +13,7 @@ One person maintains this Hub. The effort below is **modelled**, not measured.
 
 ## Owner actions automation cannot do
 
-- Add the `NAME_SCAN_LIST` repository secret. Until it exists, the Pages workflow refuses to publish.
+- When the build stops on the name check, run `NAME_GUARD_SHOW=1 python build.py` to see the phrases. Add an award, organisation or place to `data/approved-names.json` in a pull request; a person only ever appears in a winner record with a public source link. The `NAME_SCAN_LIST` secret is optional.
 - Protect the `main` branch (`tools/protect_branch.sh`, which needs an admin token).
 - Re-read any page that blocks automated checks. The Ethnicity Awards page did this on 22 November 2026.
 - Retire the Hub, or hand it to a successor, using the *Build hub › Handover* page.

@@ -10,10 +10,14 @@ Output: _site/ (index.html, fonts, llms.txt, open data, metadata files)
 
 Environment:
   CSP=0            leave the Content Security Policy out (sandboxed previews)
-  NAME_SCAN_LIST   newline-separated identifiers that must never appear (held as a secret)
-  REQUIRE_SCAN=1   fail if NAME_SCAN_LIST is missing (used by the Pages workflow)
+  NAME_SCAN_LIST   optional: newline-separated identifiers that must never appear (held as a secret)
+  NAME_GUARD_SHOW=1  print the unapproved phrases the name guard finds (local use only)
+The name guard (tools/name_guard.py) always runs: nobody is named unless a public source named them first.
 """
 import base64, glob, hashlib, json, os, re, shutil, sys
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "tools"))
+import name_guard  # noqa: E402
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "_site")
@@ -115,19 +119,28 @@ def csp_meta(html):
     return '<meta http-equiv="Content-Security-Policy" content="%s">' % pol
 
 
-def scan(text):
-    """Return the number of listed identifiers found, or -1 when no list was supplied.
-    Plain lines match anywhere; lines starting "w:" match as whole words."""
+def scan(text, data=None):
+    """Return 0 when nothing published names a person without a public source; exit otherwise.
+    First the name guard (always). Then, if NAME_SCAN_LIST is set, the private list of identifiers:
+    plain lines match anywhere, lines starting "w:" match as whole words."""
+    if data is not None:
+        unknown, unsourced = name_guard.check(text, data)
+        if unknown or unsourced:
+            print("name guard: %d unapproved name-like phrase(s), %d winner record(s) without a public source" % (len(unknown), len(unsourced)), file=sys.stderr)
+            if os.environ.get("NAME_GUARD_SHOW") == "1":
+                print("  " + "\n  ".join(unknown + ["public_winners row %d" % i for i in unsourced]), file=sys.stderr)
+            print("FAIL: approve each phrase in data/approved-names.json or give the record a public source (run with NAME_GUARD_SHOW=1 locally to see them)", file=sys.stderr)
+            sys.exit(5)
+        print("name guard: every name-like phrase is approved or sits in a sourced winner record")
     lst = os.environ.get("NAME_SCAN_LIST", "")
     if not lst and os.environ.get("NAME_SCAN_FILE"):
         lst = open(os.environ["NAME_SCAN_FILE"], encoding="utf8").read()
     names = [n.strip() for n in lst.splitlines() if n.strip()]
     if not names:
-        if os.environ.get("REQUIRE_SCAN") == "1":
-            print("FAIL: NAME_SCAN_LIST not set; refusing to publish", file=sys.stderr)
-            sys.exit(3)
-        print("note: identifier scan skipped (NAME_SCAN_LIST not set); the page will report K20 as not run")
-        return -1
+        if data is None:
+            return -1
+        print("note: no private identifier list supplied (optional); the name guard has run")
+        return 0
     low = text.lower()
     hits = 0
     for n in names:
@@ -145,7 +158,7 @@ def scan(text):
 def main():
     # First pass: scan everything that will be published, then record the result in the data.
     html, data, _ = assemble(build_scan=None)
-    result = scan(html)
+    result = scan(html + "\n" + llms_txt(data), data)
     html, data, _ = assemble(build_scan=result)
     csp = "" if os.environ.get("CSP") == "0" else csp_meta(html.replace("__CSP__", ""))
     html = html.replace("__CSP__", csp)
