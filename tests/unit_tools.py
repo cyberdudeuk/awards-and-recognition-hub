@@ -25,6 +25,22 @@ class Policy(unittest.TestCase):
         self.assertEqual(policy_scan.check_text("a", "UID:csa-deadline-2026@recognition-portfolio.gov.uk"), [])
 
 
+class Sources(unittest.TestCase):
+    """D56: a bot check (403) is not a broken link; a 404 or a dead host is."""
+    def test_classify(self):
+        import check_sources as cs
+        self.assertEqual(cs.classify(200), "ok")
+        for st in (401, 403, 429): self.assertEqual(cs.classify(st), "blocked")
+        for st in (404, 410, 500, "URLError", "timeout"): self.assertEqual(cs.classify(st), "broken")
+
+    def test_report_counts_only_broken(self):
+        import check_sources as cs
+        out, n = cs.report([("A", "https://a.example", 200, "ok"), ("B", "https://b.example", 403, "blocked")])
+        self.assertEqual(n, 0); self.assertIn("1 blocked", out)
+        out, n = cs.report([("C", "https://c.example", 404, "broken")])
+        self.assertEqual(n, 1); self.assertIn("**broken**", out)
+
+
 class Build(unittest.TestCase):
     def test_scan_word_boundary(self):
         os.environ["NAME_SCAN_LIST"] = "w:qzxwordv\nTesty Fixtureson"

@@ -322,7 +322,7 @@ details.tut summary{list-style:none; cursor:pointer} details.tut summary::-webki
 @media (max-width:560px){ .signpost{grid-template-columns:1fr} .signpost .spr{justify-content:flex-start; text-align:left} }
 .related{display:flex; flex-wrap:wrap; gap:6px; align-items:center}
 .feedback{display:flex; flex-wrap:wrap; gap:8px; align-items:center; color:var(--muted)}
-.note.hasico{display:grid; grid-template-columns:20px minmax(0,1fr); gap:10px; align-items:start} .note.hasico > *:not(.noteico){grid-column:2} .noteico{grid-row:1/span 9; margin-top:2px}
+.note.hasico{display:grid; grid-template-columns:20px minmax(0,1fr); gap:10px; align-items:start} .note.hasico > *:not(.noteico){grid-column:2} .noteico{grid-row:1; margin-top:2px} /* D62: spanning 9 rows added 8 empty gaps under short notes */
 details.alt summary{cursor:pointer}
 .accp{position:fixed; right:max(12px, env(safe-area-inset-right,0px)); top:calc(var(--mast) + env(safe-area-inset-top,0px) + 8px); z-index:85; width:min(380px, calc(100vw - 24px)); max-height:calc(100vh - 90px); overflow:auto; background:var(--surface); color:var(--ink); border:1px solid var(--rule); border-radius:12px; padding:14px; box-shadow:0 20px 50px rgba(0,0,0,.28); display:flex; flex-direction:column; gap:10px}
 .accp .accsw{width:100%; text-align:left; align-items:flex-start} .accp .accsw .track{margin-top:3px; background:var(--rule)}

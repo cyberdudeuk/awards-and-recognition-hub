@@ -3,6 +3,16 @@
 The full log, with notes for every release since v2026.10.17.1, lives in `data/portal-data.json` (`releases`). The Hub shows it under *Build hub › Release log*.
 
 
+
+## v2026.12.02.26 (2 December 2026)
+
+- **D56. Bot checks are not broken links.** The weekly source check reports 401, 403 and 429 as "blocked by the site: read it in a browser", and opens an issue only for real breakage. This closes the false alarm in issue #25 (Diversity UK, 403).
+- **D57. Passed deadlines are caught.** New live check K66 warns when a route row still calls a passed deadline open. The KAVS row now says its 2027 nominations closed on 1 December 2026; the organiser page was read on 1 December 2026.
+- **D59. Per-route word limits.** The nomination draft now uses each route's own limit: Civil Service Awards 600, AI & Data Challenge 400. It also shows the Challenge form's shape (problem, change needed, datasets and organisations) mapped onto STAR, and passes it to the AI drafting prompt. K67 keeps limits in step with each route's stated format.
+- **D62. Note layout.** Notes with an icon no longer leave an empty band under their text. The "To continue" note in every workflow no longer squeezes its text into one-letter lines.
+- **D61. Word limits survive typos.** A typed word limit that is not a number now falls back to the route's own limit instead of switching the limit off.
+- **D60. Duplicate check IDs are caught.** Check IDs must be unique: two checks sharing an ID let a break test test the wrong one. The smoke test now fails on duplicates.
+- **D58. Publishing wording.** The pages.yml wording no longer claims a publishing gate that was removed in release 22. The GitHub config check now fails on that kind of drift.
 ## v2026.11.30.25 (30 November 2026)
 
 - **Civil Service AI & Data Challenge 2026 to 2027 in full (CR-011).** Applications close at 6pm on Thursday 10 December 2026. The calendar adds:

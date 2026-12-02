@@ -11,6 +11,11 @@ for f in glob.glob(os.path.join(ROOT, ".github/**/*.yml"), recursive=True):
     for u in re.findall(r"uses:\s*([^\s#]+)", open(f, encoding="utf8").read()):
         if u.startswith("./"): continue
         if not re.search(r"@[0-9a-f]{40}$", u): bad.append("%s: action not pinned to a commit SHA: %s" % (rel, u))
+# D58: a comment or step name must not promise a gate the workflow does not set (it misled the owner about publishing)
+for f in glob.glob(os.path.join(ROOT, ".github/workflows/*.yml")):
+    t = open(f, encoding="utf8").read()
+    if "REQUIRE_SCAN" in t and not re.search(r"REQUIRE_SCAN:\s*['\"]?1", t):
+        bad.append("%s: mentions REQUIRE_SCAN but never sets it" % os.path.relpath(f, ROOT))
 app = "".join(open(f, encoding="utf8").read() for f in glob.glob(os.path.join(ROOT, "src/app/*.js")))
 for t in sorted(set(re.findall(r'"([a-z_]+\.yml)"', app))):
     if not (os.path.exists(os.path.join(ROOT, ".github/ISSUE_TEMPLATE", t)) or os.path.exists(os.path.join(ROOT, ".github/workflows", t)) or os.path.exists(os.path.join(ROOT, ".github", t))):

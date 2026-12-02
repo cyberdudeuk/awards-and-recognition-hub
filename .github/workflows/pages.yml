@@ -1,5 +1,6 @@
 name: pages
-# Publishes the tested build to the gh-pages branch. Refuses to publish unless the identifier scan ran (REQUIRE_SCAN=1).
+# Publishes the tested build to the gh-pages branch. Nothing is published if the build stops: the name guard always runs,
+# and the optional NAME_SCAN_LIST secret adds a private list of identifiers that must never appear.
 on:
   push: { branches: [main] }
   workflow_dispatch:
@@ -18,7 +19,7 @@ jobs:
         with: { node-version: '22', cache: npm }
       - run: pip install -r requirements.txt && python -m playwright install --with-deps chromium
       - run: npm ci
-      - name: Build with the identifier scan required
+      - name: Build (name guard always; private identifier list too when the secret is set)
         env: { NAME_SCAN_LIST: "${{ secrets.NAME_SCAN_LIST }}" }
         run: python build.py
       - run: python tests/smoke.py 1280 light

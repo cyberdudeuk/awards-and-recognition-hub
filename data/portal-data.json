@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Awards and Recognition Hub",
-  "version": "v2026.11.30.25",
-  "build_date": "2026-11-30",
+  "version": "v2026.12.02.26",
+  "build_date": "2026-12-02",
   "source_verified": "2026-11-22",
   "calname": "Awards and Recognition Hub",
   "caldesc": "Verified award deadlines and ceremonies plus clearly labelled preparation and monitoring reminders. Dates marked TBC or WATCH are not verified award deadlines.",
@@ -1797,8 +1797,14 @@
   {
    "v": "v2026.11.30.25",
    "date": "2026-11-30",
-   "status": "Current",
+   "status": "Superseded",
    "notes": "The Civil Service AI & Data Challenge 2026 to 2027 in full: applications close at 6pm on Thursday 10 December 2026, and the calendar now carries the workshops (February to March 2027, tentative), team submissions (25 March), Semi-Finalists (5 May), Semi-Finals (19 and 20 May) and Grand Finale (7 July 2027). The route row no longer says the cycle is unpublished, and the organisers are corrected to DCMS, Cabinet Office, NTT DATA and Global Government Forum (CR-011)."
+  },
+  {
+   "v": "v2026.12.02.26",
+   "date": "2026-12-02",
+   "status": "Current",
+   "notes": "Keeping the Hub honest on its own. The weekly source check now tells a site that blocks automated requests (Diversity UK, 403) apart from a broken link, so bot checks no longer open false alarms (D56). A new live check warns when a route still calls a passed deadline open, and the King's Award for Voluntary Service row now says its 2027 nominations closed on 1 December 2026 (D57). The nomination draft now knows each route's own word limit and form shape: 400 words for the AI & Data Challenge, mapped onto STAR (D59). A misleading workflow comment about publishing is corrected (D58)."
   }
  ],
  "public_winners": [
@@ -2765,8 +2771,8 @@
    "KAVS",
    "King's Award for Voluntary Service (DCMS)",
    "https://kavs.dcms.gov.uk/make-a-nomination/",
-   "KAVS 2027 nominations close 1 Dec 2026 (confirmed 22 Nov 2026); group eligibility. The nomination page does not state the announcement date",
-   "2026-11-22",
+   "KAVS 2027 nominations closed 1 Dec 2026 (page still showed that deadline when read 1 Dec 2026); next round not yet announced; group eligibility",
+   "2026-12-01",
    14,
    "Verified"
   ],
