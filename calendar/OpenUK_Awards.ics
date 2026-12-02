@@ -1,0 +1,122 @@
+BEGIN:VCALENDAR
+PRODID:-//Awards and Recognition Hub//Release v2026.11.30.25//EN
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:OpenUK Awards
+X-WR-TIMEZONE:Europe/London
+X-WR-CALDESC:Verified award deadlines and ceremonies plus clearly labelled 
+ preparation and monitoring reminders. Dates marked TBC or WATCH are not ve
+ rified award deadlines.
+BEGIN:VEVENT
+UID:openuk-honours-2026@recognition-portfolio.gov.uk
+DTSTAMP:20261130T120000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:[MILESTONE][OPENUK] OpenUK New Year's Honours List 2026 published
+DESCRIPTION:OpenUK says its 6th annual New Year's Honours List will be shar
+ ed at midnight on 31 December (organiser page\, read 29 Nov 2026). Not a n
+ omination route: OpenUK chooses the people listed.
+CATEGORIES:Recognition,Milestone,OpenUK Awards
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://openuk.uk/honours
+COLOR:teal
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:[MILESTONE][OPENUK] OpenUK New Year's Honours List 2026 publish
+ ed
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:openuk-cycle-watch-2027@recognition-portfolio.gov.uk
+DTSTAMP:20261130T120000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+RRULE:FREQ=MONTHLY;COUNT=4
+SUMMARY:[WATCH][OPENUK] Check for the OpenUK Awards 2027 nomination window
+DESCRIPTION:Portfolio monitoring reminder\, not a deadline. No 2027 dates w
+ ere published when the organiser page was read on 29 Nov 2026. Past window
+ s opened 9 Jul 2024\, 10 Jul 2025 and 6 Aug 2026\, and closed mid-Septembe
+ r each year. Open technology projects\, organisations and people can self-
+ nominate\; there is no public sector category\, so government open source 
+ enters the general categories (for example Open Source Software\, Governan
+ ce or Community).
+CATEGORIES:Recognition,Watch,OpenUK Awards,Date-TBC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://openuk.uk/awards/
+COLOR:teal
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:[WATCH][OPENUK] Check for the OpenUK Awards 2027 nomination win
+ dow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:openuk-deadline-2027@recognition-portfolio.gov.uk
+DTSTAMP:20261130T120000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:[DEADLINE][OPENUK] OpenUK Awards 2027 nominations close (estimated)
+DESCRIPTION:Estimate\, not an organiser date: OpenUK had not published 2027
+  dates when its awards page was read on 29 Nov 2026. The window has closed
+  on a Sunday in mid-September four years running (24 Sep 2023\, 15 Sep 202
+ 4\, 14 Sep 2025\, 13 Sep 2026)\, so Sunday 12 Sep 2027 is the working date
+ . Nominations have opened between 9 Jul and 6 Aug. Replace this with OpenU
+ K's date as soon as it is published\; the 1 June watch item is the reminde
+ r.
+CATEGORIES:Recognition,Deadline,OpenUK Awards,Date-TBC
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://openuk.uk/awards/
+COLOR:teal
+BEGIN:VALARM
+TRIGGER:-P30D
+ACTION:DISPLAY
+DESCRIPTION:[DEADLINE][OPENUK] OpenUK Awards 2027 nominations close (estima
+ ted)
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:[DEADLINE][OPENUK] OpenUK Awards 2027 nominations close (estima
+ ted)
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:[DEADLINE][OPENUK] OpenUK Awards 2027 nominations close (estima
+ ted)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:openuk-ceremony-2027@recognition-portfolio.gov.uk
+DTSTAMP:20261130T120000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:[CEREMONY][OPENUK] OpenUK Awards 2027 ceremony (estimated)
+DESCRIPTION:Estimate\, not an organiser date: no 2027 ceremony date was pub
+ lished when OpenUK's page was read on 29 Nov 2026. Past ceremonies: 20 Nov
+  2023\, 28 Nov 2024\, 4 Dec 2025 and 5 Nov 2026\, three of them on a Thurs
+ day\, at the House of Lords or House of Commons. Thursday 4 Nov 2027 is th
+ e working date\; the shortlist is at most three per category.
+CATEGORIES:Recognition,Ceremony,OpenUK Awards,Date-TBC
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://openuk.uk/awards/
+COLOR:teal
+BEGIN:VALARM
+TRIGGER:-P14D
+ACTION:DISPLAY
+DESCRIPTION:[CEREMONY][OPENUK] OpenUK Awards 2027 ceremony (estimated)
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:[CEREMONY][OPENUK] OpenUK Awards 2027 ceremony (estimated)
+END:VALARM
+END:VEVENT
+END:VCALENDAR
