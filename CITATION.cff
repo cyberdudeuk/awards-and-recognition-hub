@@ -4,8 +4,7 @@ title: "Awards and Recognition Hub"
 abstract: "Verified award dates, fair ways to recognise people and teams, and tools to send recognition where people work. Formerly the Recognition Opportunities Portal. Not an official GOV.UK service."
 type: software
 authors:
-  - family-names: Silva
-    given-names: Emanuel
+  - name: cyberdudeuk
     orcid: "https://orcid.org/0009-0000-5880-7219"
 version: "v2026.11.24.19"
 date-released: "2026-11-24"
