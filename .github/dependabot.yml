@@ -1,5 +1,6 @@
 version: 2
 updates:
-  - { package-ecosystem: github-actions, directory: "/", schedule: { interval: weekly } }
+  # CodeQL init and analyze must move together, or the scan refuses to run (Dependabot #33, #35).
+  - { package-ecosystem: github-actions, directory: "/", schedule: { interval: weekly }, groups: { codeql: { patterns: ["github/codeql-action*"] } } }
   - { package-ecosystem: pip, directory: "/", schedule: { interval: weekly } }
   - { package-ecosystem: npm, directory: "/", schedule: { interval: weekly } }
