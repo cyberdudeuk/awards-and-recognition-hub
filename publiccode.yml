@@ -1,0 +1,31 @@
+# publiccode.yml: machine-readable description for public sector software catalogues.
+# Standard: https://yml.publiccode.tools  Drafted from the README and CITATION.cff.
+# legal.license restates the repository's own licence files; it changes no licence.
+# No email address is given: contact is by the contact form only.
+publiccodeYmlVersion: '0'
+name: Awards and Recognition Hub
+url: https://github.com/cyberdudeuk/awards-and-recognition-hub
+landingURL: https://cyberdudeuk.github.io/awards-and-recognition-hub/
+softwareVersion: v2026.11.30.25
+releaseDate: '2026-11-30'
+platforms:
+- web
+categories:
+- knowledge-management
+developmentStatus: development
+softwareType: standalone/web
+description:
+  en:
+    shortDescription: Verified award dates and fair ways to recognise people and teams in the public sector.
+    longDescription: 'Verified award dates, fair ways to recognise people and teams, and tools to send recognition where people work. Formerly the Recognition Opportunities Portal. Not an official GOV.UK service.'
+    documentation: https://cyberdudeuk.github.io/awards-and-recognition-hub/
+legal:
+  license: MIT AND OGL-UK-3.0
+maintenance:
+  type: community
+  contacts:
+  - name: Awards and Recognition Hub maintainers (contact form only)
+localisation:
+  localisationReady: false
+  availableLanguages:
+  - en
