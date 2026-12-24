@@ -35,7 +35,7 @@ Categories follow the 2026 list (Open Source Software, Open Hardware, Open Data,
 | Candidate | Category | Fit | Gap to close by summer | Proposed |
 | --- | --- | --- | --- | --- |
 | [OpenGovernment UK](https://cyberdudeuk.github.io/opengovernment-uk/) | Open Data | One open register of the UK state: every public body, who it answers to, who pays for it and who owns it. MIT licence | Named re-users, data downloads, citations | Yes |
-| [GitHub Repos Asset Catalogue](https://cyberdudeuk.github.io/github-repos-asset-catalogue/) | Open Source Software | Organises UK public sector code on GitHub for reuse. MIT licence | Teams that found and reused code through it | Yes |
+| [GitHub Repos Asset Catalogue](https://gds-dtx.github.io/github-repos-asset-catalogue/) | Open Source Software | Organises UK public sector code on GitHub for reuse. MIT licence | Teams that found and reused code through it | Yes |
 | [Public Sector Data Quality Commons](https://cyberdudeuk.github.io/dq-commons/) | Community | Open toolkit, portal and playbook for data quality, with working groups. MIT licence | Active members and contributors; the practice group has not met yet | Yes, if the group is running by July |
 | Em | Individual | Self-nomination is allowed; the body of open work above plus the Knowledge Web and the Legacy Technology Observatory | Confirm Individual-category eligibility before the window opens | Yes |
 | [Legacy Technology Observatory](https://cyberdudeuk.github.io/legacy-technology-observatory/) | Open Data | Sourced evidence on legacy technology in UK public services | No OSI-recognised licence on the repository yet | Not this year, unless the licence is fixed |
