@@ -1,0 +1,190 @@
+BEGIN:VCALENDAR
+PRODID:-//Awards and Recognition Hub//Release v2026.11.30.25//EN
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Civil Service AI & Data Challenge
+X-WR-TIMEZONE:Europe/London
+X-WR-CALDESC:Verified award deadlines and ceremonies plus clearly labelled 
+ preparation and monitoring reminders. Dates marked TBC or WATCH are not ve
+ rified award deadlines.
+BEGIN:VEVENT
+UID:datac-cycle-watch-2027@recognition-portfolio.gov.uk
+DTSTAMP:20261130T120000Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:[WATCH][DATAC] Civil Service AI & Data Challenge 2026 to 2027: appl
+ ications open
+DESCRIPTION:Applications for the 2026 to 2027 Civil Service AI & Data Chall
+ enge opened on Monday 2 November 2026 (challenge site\, read 22 Nov 2026).
+  Applications close on Thursday 10 December 2026\; see the deadline entry.
+  Entrants need line-manager approval.
+CATEGORIES:Recognition,Watch,Civil Service AI & Data Challenge
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://datachallenge.uk/
+COLOR:slateblue
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:[WATCH][DATAC] Civil Service AI & Data Challenge 2026 to 2027: 
+ applications open
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:datac-deadline-2026@recognition-portfolio.gov.uk
+DTSTAMP:20261130T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:[DEADLINE][DATAC] Civil Service AI & Data Challenge 2026 to 2027 ap
+ plications close
+DESCRIPTION:Official date: applications for the 2026 to 2027 programme clos
+ e at 6pm on Thursday 10 December 2026 (challenge FAQ\, read 30 Nov 2026). 
+ Open to civil servants in every role\, grade and profession\, and other ce
+ ntral government staff\; every entrant\, including each co-submitter\, nee
+ ds line-manager approval. Up to 300 words on skills and motivation\, and u
+ p to 400 words per idea. Workshops follow in February to March 2027.
+CATEGORIES:Recognition,Deadline,Civil Service AI & Data Challenge
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://datachallenge.uk/
+COLOR:slateblue
+BEGIN:VALARM
+TRIGGER:-P14D
+ACTION:DISPLAY
+DESCRIPTION:[DEADLINE][DATAC] Civil Service AI & Data Challenge 2026 to 202
+ 7 applications close
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:[DEADLINE][DATAC] Civil Service AI & Data Challenge 2026 to 202
+ 7 applications close
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:datac-workshops-2027@recognition-portfolio.gov.uk
+DTSTAMP:20261130T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:[MILESTONE][DATAC] AI & Data Challenge workshops begin (February to
+  March 2027)
+DESCRIPTION:Official timeline: workshops run in February to March 2027\; no
+  exact days are published. Longlisted idea originators meet departmental s
+ taff and sponsors to test and refine ideas. Planning placeholder for the s
+ tart of February.
+CATEGORIES:Recognition,Milestone,Civil Service AI & Data Challenge,Date-TBC
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://datachallenge.uk/about/
+COLOR:slateblue
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:[MILESTONE][DATAC] AI & Data Challenge workshops begin (Februar
+ y to March 2027)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:datac-team-submission-2027@recognition-portfolio.gov.uk
+DTSTAMP:20261130T120000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:[DEADLINE][DATAC] AI & Data Challenge team submissions to the judge
+ s due
+DESCRIPTION:Official date: after the workshops\, nascent teams submit a com
+ bined proposal to the judging panel by 25 March 2027 (challenge FAQ\, read
+  30 Nov 2026). Judges look for evidence that relevant departmental staff s
+ upport the idea.
+CATEGORIES:Recognition,Deadline,Civil Service AI & Data Challenge
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://datachallenge.uk/faq/
+COLOR:slateblue
+BEGIN:VALARM
+TRIGGER:-P14D
+ACTION:DISPLAY
+DESCRIPTION:[DEADLINE][DATAC] AI & Data Challenge team submissions to the j
+ udges due
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:[DEADLINE][DATAC] AI & Data Challenge team submissions to the j
+ udges due
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:datac-semifinalists-2027@recognition-portfolio.gov.uk
+DTSTAMP:20261130T120000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:[MILESTONE][DATAC] AI & Data Challenge: eight Semi-Finalists announ
+ ced
+DESCRIPTION:Official date: the eight Semi-Finalist ideas are published on 5
+  May 2027 and teams are formed around them (challenge site\, read 30 Nov 2
+ 026).
+CATEGORIES:Recognition,Milestone,Civil Service AI & Data Challenge
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://datachallenge.uk/about/
+COLOR:slateblue
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:[MILESTONE][DATAC] AI & Data Challenge: eight Semi-Finalists an
+ nounced
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:datac-semifinals-2027@recognition-portfolio.gov.uk
+DTSTAMP:20261130T120000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270521
+SUMMARY:[MILESTONE][DATAC] AI & Data Challenge hackathon Semi-Finals
+DESCRIPTION:Official dates: hackathons and Semi-Finals on 19 and 20 May 202
+ 7\; each team attends one of the two days\, builds a working model in the 
+ morning and presents to the judges in the afternoon (challenge FAQ\, read 
+ 30 Nov 2026).
+CATEGORIES:Recognition,Milestone,Civil Service AI & Data Challenge
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://datachallenge.uk/about/
+COLOR:slateblue
+BEGIN:VALARM
+TRIGGER:-P14D
+ACTION:DISPLAY
+DESCRIPTION:[MILESTONE][DATAC] AI & Data Challenge hackathon Semi-Finals
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:[MILESTONE][DATAC] AI & Data Challenge hackathon Semi-Finals
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:datac-finale-2027@recognition-portfolio.gov.uk
+DTSTAMP:20261130T120000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:[CEREMONY][DATAC] AI & Data Challenge: Grand Finale
+DESCRIPTION:Official date: the four finalist teams present to senior leader
+ s on 7 July 2027 and the winner receives £50\,000 of development support 
+ (challenge site\, read 30 Nov 2026).
+CATEGORIES:Recognition,Ceremony,Civil Service AI & Data Challenge
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://datachallenge.uk/about/
+COLOR:slateblue
+BEGIN:VALARM
+TRIGGER:-P14D
+ACTION:DISPLAY
+DESCRIPTION:[CEREMONY][DATAC] AI & Data Challenge: Grand Finale
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:[CEREMONY][DATAC] AI & Data Challenge: Grand Finale
+END:VALARM
+END:VEVENT
+END:VCALENDAR
